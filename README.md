@@ -1,7 +1,7 @@
 **How do I approach designing software?**
 - Understanding the issue and the demands of the user is the first step in my software design process, after which I divide the system into smaller, more manageable parts. For this project, I considered what I wanted the setting to depict—a realistic workspace—and then determined the items, lighting, and camera actions required to make it happen. Clarity, modularity, and design decisions that promote both utility and maintainability are my major priorities.
 
-  **What new design skills has your work on the project helped you to craft?**
+**What new design skills has your work on the project helped you to craft?**
 - I had not previously dealt with spatial and visual design, but this project helped me hone those talents. I discovered how a scene's sense of realism and balance may be influenced by the positioning, size, and orientation of items in a three-dimensional area. Additionally, I learned how to design with lighting and materials in mind and how ambient, diffuse, and specular elements alter the appearance of surfaces. These abilities helped me to think about how design decisions affect usability and visual communication in addition to usefulness.
 
 **What design process did you follow for your project work?**
