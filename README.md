@@ -1,3 +1,5 @@
+<img width="763" height="547" alt="Screenshot 2025-12-18 at 7 56 16 PM" src="https://github.com/user-attachments/assets/37aa878a-6ceb-49b7-ad04-60de8a9feb62" />
+
 **How do I approach designing software?**
 - Understanding the issue and the demands of the user is the first step in my software design process, after which I divide the system into smaller, more manageable parts. For this project, I considered what I wanted the setting to depict—a realistic workspace—and then determined the items, lighting, and camera actions required to make it happen. Clarity, modularity, and design decisions that promote both utility and maintainability are my major priorities.
 
